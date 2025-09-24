@@ -1,0 +1,1 @@
+{"version":3,"file":"Inventario.d.ts","sourceRoot":"","sources":["../../src/managers/Inventario.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,mBAAmB,CAAC;AAE3C,qBAAa,UAAU;IACrB,OAAO,CAAC,OAAO,CAAgB;IAE/B,SAAS,CAAC,MAAM,EAAE,MAAM;IAIxB,MAAM;IAON,cAAc;CAMf"}

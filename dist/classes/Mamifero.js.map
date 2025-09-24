@@ -1,0 +1,1 @@
+{"version":3,"file":"Mamifero.js","sourceRoot":"","sources":["../../src/classes/Mamifero.ts"],"names":[],"mappings":";;;AAAA,qCAAkC;AAElC,MAAa,QAAS,SAAQ,eAAM;IAClC,SAAS;QACP,OAAO,CAAC,GAAG,CAAC,GAAG,IAAI,CAAC,IAAI,cAAc,CAAC,CAAC;IAC1C,CAAC;IACD,KAAK;QACH,OAAO,CAAC,GAAG,CAAC,GAAG,IAAI,CAAC,IAAI,iBAAiB,CAAC,CAAC;IAC7C,CAAC;CACF;AAPD,4BAOC"}
